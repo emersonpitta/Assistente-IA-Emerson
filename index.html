@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12372f">
+  <title>Prefeitura Responde</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar" aria-label="Informações do assistente">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img">
+            <path d="M4 21h16M6 21V10l6-5 6 5v11M9 21v-7h6v7M9 10h.01M12 10h.01M15 10h.01" />
+          </svg>
+        </div>
+        <div>
+          <p class="brand-name">Prefeitura</p>
+          <p class="brand-service">Responde</p>
+        </div>
+      </div>
+
+      <div class="sidebar-content">
+        <p class="sidebar-label">Assistente municipal</p>
+        <h1>Informação oficial, sem complicação.</h1>
+        <p class="sidebar-text">
+          Tire dúvidas e encontre os próximos passos com respostas baseadas apenas em conteúdo municipal validado.
+        </p>
+      </div>
+
+      <div class="privacy-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+        <p><strong>Privacidade</strong><br>Não solicite ou informe dados pessoais.</p>
+      </div>
+    </aside>
+
+    <section class="chat-section" aria-label="Conversa com o assistente">
+      <header class="chat-header">
+        <div>
+          <p class="status"><span aria-hidden="true"></span>Assistente disponível</p>
+          <p class="context">MVP sem município configurado</p>
+        </div>
+        <button class="icon-button" id="clearButton" type="button" title="Limpar conversa" aria-label="Limpar conversa">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 10v6M14 10v6" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="notice" role="note">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 11v5M12 8h.01" />
+        </svg>
+        <p>
+          Esta versão utiliza somente conteúdo oficial fornecido e validado.
+          Município e canais ainda não foram configurados.
+        </p>
+      </div>
+
+      <div class="conversation" id="conversation" aria-live="polite" aria-label="Mensagens da conversa">
+        <article class="message assistant-message">
+          <div class="avatar" aria-hidden="true">PR</div>
+          <div class="message-content">
+            <p>Olá! Posso ajudar com dúvidas sobre serviços municipais.</p>
+            <p>Como ainda não temos conteúdo oficial configurado, não vou inventar respostas. Informe sua dúvida para que eu mostre claramente quando uma informação não estiver disponível.</p>
+          </div>
+        </article>
+      </div>
+
+      <form class="composer" id="questionForm">
+        <label class="sr-only" for="questionInput">Digite sua pergunta</label>
+        <textarea
+          id="questionInput"
+          name="question"
+          rows="1"
+          maxlength="500"
+          placeholder="Digite sua pergunta sobre serviços municipais..."
+          required
+        ></textarea>
+        <button class="send-button" type="submit" aria-label="Enviar pergunta">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z" />
+            <path d="M22 2 11 13" />
+          </svg>
+        </button>
+      </form>
+      <p class="composer-caption">Não envie documentos, protocolos ou dados pessoais.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
