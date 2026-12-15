@@ -4,7 +4,7 @@
 
 Moradores precisam de informações claras sobre serviços municipais, mas nem sempre sabem onde procurar ou qual o próximo passo.
 
-O assistente **Prefeitura Responde** deve atender moradores e servidores municipais por meio de respostas em português, usando apenas conteúdo oficial fornecido e validado.
+O assistente **A Prefeitura te responde!** deve atender moradores e servidores municipais por meio de respostas em português, usando apenas conteúdo oficial fornecido e validado.
 
 ## Requisitos funcionais
 

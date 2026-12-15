@@ -1,4 +1,4 @@
-# nome do assistente: Prefeitura Responde
+# nome do assistente: A Prefeitura te responde!
 # aluno: Emerson
 ## Cenario:
 Moradores têm dúvidas ou enfrentam problemas relacionados aos serviços públicos municipais e nem sempre sabem onde encontrar informações ou qual canal oficial procurar.

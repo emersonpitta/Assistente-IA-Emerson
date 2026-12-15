@@ -1,4 +1,4 @@
-# Prefeitura Responde
+# A Prefeitura te responde!
 
 Interface conversacional estática criada como projeto acadêmico para orientar moradores e servidores de Maués/AM sobre serviços municipais.
 
@@ -9,7 +9,7 @@ Interface conversacional estática criada como projeto acadêmico para orientar 
 
 ## Visão geral
 
-O **Prefeitura Responde** permite pesquisar informações cadastradas sobre a Prefeitura de Maués por meio de uma conversa simples ou da seleção de secretarias e órgãos.
+O **A Prefeitura te responde!** permite pesquisar informações cadastradas sobre a Prefeitura de Maués por meio de uma conversa simples ou da seleção de secretarias e órgãos.
 
 O assistente:
 

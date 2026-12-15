@@ -1,6 +1,6 @@
 # Fluxos do assistente
 
-O **Prefeitura Responde** tira dúvidas sobre serviços de Maués/AM usando apenas informações oficiais consultadas. Não acessa sistemas da Prefeitura nem realiza solicitações.
+O **A Prefeitura te responde!** tira dúvidas sobre serviços de Maués/AM usando apenas informações oficiais consultadas. Não acessa sistemas da Prefeitura nem realiza solicitações.
 
 ## Intents principais
 
