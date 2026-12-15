@@ -44,10 +44,11 @@ O assistente **Prefeitura Responde** deve atender moradores e servidores municip
 
 ## Limitações
 
-- Município e serviços prioritários ainda não foram definidos.
-- Não existem documentos oficiais ou canais fornecidos no momento.
-- Sem conteúdo validado, o assistente não poderá responder com segurança.
-- Cidade, tecnologia e infraestrutura ainda dependem de confirmação.
+- Município definido: Maués/AM. Os serviços prioritários ainda precisam ser escolhidos.
+- Foram localizadas páginas públicas oficiais, mas o conteúdo coletado ainda precisa ser validado pelo responsável municipal.
+- Não foi localizada uma API pública de dados municipais. Sistemas que solicitam CPF, CNPJ ou credenciais não devem ser usados como base do assistente.
+- Algumas páginas oficiais estão sem conteúdo ou têm informações incompletas; nesses casos, o assistente deve evitar respostas específicas.
+- Tecnologia e infraestrutura ainda dependem de confirmação.
 - Informações desatualizadas podem gerar respostas incorretas sem manutenção periódica.
 
 ## Critérios de sucesso
